@@ -1,0 +1,173 @@
+{
+  "python_developer": [
+    {
+      "resume": "resume_01",
+      "score_run1": 100,
+      "score_run2": 100,
+      "missing_skills": [],
+      "reasoning": "The candidate matches all six required skills for 60 points, falls perfectly within the 2 to 5 years experience range for 20 points, holds a Bachelor's degree in Computer Science for 10 points, and possesses all three good-to-have skills for an additional 10 points. This results in a total score of 100."
+    },
+    {
+      "resume": "resume_02",
+      "score_run1": 40,
+      "score_run2": 40,
+      "missing_skills": [
+        "Django or Flask",
+        "REST APIs",
+        "Git",
+        "Unit testing (pytest)"
+      ],
+      "reasoning": "The candidate has 2 required skills (Python and SQL) out of 6, earning 20 out of 60 points. They meet the experience requirement of 2 to 5 years with 2 years of experience (20 points), and hold a Bachelor's degree in a related field (10 points), while having no good-to-have skills."
+    },
+    {
+      "resume": "resume_03",
+      "score_run1": 15,
+      "score_run2": 15,
+      "missing_skills": [
+        "Django or Flask",
+        "REST APIs",
+        "SQL (PostgreSQL or MySQL)",
+        "Git",
+        "Unit testing (pytest)"
+      ],
+      "reasoning": "The candidate has Python skills, earning partial points for required skills, but lacks all other required backend technologies, APIs, databases, and testing tools. Experience is 0 years compared to the required 2 to 5 years, and education is in Electronics and Communication rather than Computer Science or a related field."
+    },
+    {
+      "resume": "resume_04",
+      "score_run1": 40,
+      "score_run2": 40,
+      "missing_skills": [
+        "Django or Flask",
+        "REST APIs",
+        "PostgreSQL or MySQL",
+        "Git",
+        "Unit testing (pytest)"
+      ],
+      "reasoning": "The candidate matches the Python and MySQL required skills, earning partial points, but lacks Django/Flask, REST APIs, Git, and pytest. The candidate has 10 years of experience, which is outside the required 2 to 5 years range, and holds a Bachelor's degree in IT fulfilling the education requirement."
+    },
+    {
+      "resume": "resume_05",
+      "score_run1": 30,
+      "score_run2": 30,
+      "missing_skills": [
+        "Django or Flask",
+        "REST APIs",
+        "SQL (PostgreSQL or MySQL)",
+        "Git",
+        "Unit testing (pytest)"
+      ],
+      "reasoning": "The candidate has Python and meets both the experience range and education requirements, earning points for those categories. However, they lack five of the six required backend skills, resulting in a low overall score. They also do not possess any of the good-to-have skills."
+    },
+    {
+      "resume": "resume_06",
+      "score_run1": 15,
+      "score_run2": 20,
+      "missing_skills": [
+        "Python",
+        "Django or Flask",
+        "REST APIs",
+        "Git",
+        "Unit testing (pytest)"
+      ],
+      "reasoning": "The candidate has only 1 year of experience, falling short of the required 2 to 5 years, and possesses a B.Com degree instead of the preferred Computer Science or IT background. Out of the six required skills, only SQL is matched, resulting in partial credit, with no good-to-have skills present."
+    },
+    {
+      "resume": "resume_07",
+      "score_run1": 45,
+      "score_run2": 45,
+      "missing_skills": [
+        "Django",
+        "REST APIs",
+        "Git",
+        "Unit testing (pytest)"
+      ],
+      "reasoning": "The candidate has 3 out of the 6 required skills (Python, Flask, and SQL), earning 30 points. The experience is 15 years, which exceeds the required 2 to 5 years range, earning 0 points for the range match. Education consists of a diploma rather than the required Bachelor's degree, resulting in 0 points for education. No good-to-have skills were matched, adding 0 points."
+    }
+  ],
+  "data_analyst": [
+    {
+      "resume": "resume_01",
+      "score_run1": 40,
+      "score_run2": 40,
+      "missing_skills": [
+        "Excel",
+        "Power BI or Tableau",
+        "Statistics",
+        "Data cleaning and reporting"
+      ],
+      "reasoning": "The candidate has a Bachelor's degree in Computer Science (10 points) and 3 years of experience matching the required range (20 points), along with Python and basic database skills. However, they lack most required data analysis skills such as Excel, Power BI or Tableau, Statistics, and Data cleaning, resulting in only 10 points out of 60 for required skills and 0 points for good-to-have skills."
+    },
+    {
+      "resume": "resume_02",
+      "score_run1": 88,
+      "score_run2": 85,
+      "missing_skills": [
+        "Basic machine learning"
+      ],
+      "reasoning": "The candidate has almost all required skills, including SQL, Excel, Power BI, Python with Pandas, Statistics, and reporting, accounting for 50 out of 60 points. They meet the experience requirement with 2 years of experience (20 points), hold a Bachelor's degree in Statistics (10 points), and possess the good-to-have communication and presentation skills (8 out of 10 points for good-to-haves)."
+    },
+    {
+      "resume": "resume_03",
+      "score_run1": 30,
+      "score_run2": 30,
+      "missing_skills": [
+        "SQL",
+        "Excel",
+        "Power BI or Tableau",
+        "Python (Pandas)",
+        "Statistics",
+        "Data cleaning and reporting"
+      ],
+      "reasoning": "The candidate matches the 0-3 years experience requirement and has a Bachelor's degree (though in Electronics and Communication), earning full points for experience and education. However, they only possess one required skill (Python) out of six, missing critical tools like SQL, Excel, and Power BI, and do not have any good-to-have skills."
+    },
+    {
+      "resume": "resume_04",
+      "score_run1": 20,
+      "score_run2": 25,
+      "missing_skills": [
+        "SQL",
+        "Excel",
+        "Power BI or Tableau",
+        "Statistics",
+        "Data cleaning and reporting"
+      ],
+      "reasoning": "The candidate has 1 out of 6 required skills (Python), earning 10 points. Experience is 10 years, which exceeds the required 0 to 3 years range, yielding 0 points for the experience match. Education is a B.E. in IT, meeting the related field requirement for 10 points, and no good-to-have skills were matched, resulting in a total score of 20."
+    },
+    {
+      "resume": "resume_05",
+      "score_run1": 25,
+      "score_run2": 25,
+      "missing_skills": [
+        "SQL",
+        "Excel",
+        "Power BI or Tableau",
+        "Statistics",
+        "Data cleaning and reporting"
+      ],
+      "reasoning": "The candidate has a degree in Information Technology and possesses Python skills, earning 10 points for education and 10 points for a partial skill match. However, they exceed the required experience range (4 years vs. 0-3 years) and lack most of the required data analysis skills such as SQL, Excel, and Power BI, resulting in a low overall score."
+    },
+    {
+      "resume": "resume_06",
+      "score_run1": 48,
+      "score_run2": 48,
+      "missing_skills": [
+        "Python (Pandas)",
+        "Statistics",
+        "Data cleaning and reporting"
+      ],
+      "reasoning": "The candidate matches 3 out of 6 required skills (earning 30 out of 60 points), has 1 year of experience which falls within the required 0 to 3 years range (earning the full 20 points), and holds a Bachelor's degree though not in a directly listed related field (earning 0 out of 10 points for education). No good-to-have skills were explicitly mentioned."
+    },
+    {
+      "resume": "resume_07",
+      "score_run1": 30,
+      "score_run2": 30,
+      "missing_skills": [
+        "Excel",
+        "Power BI or Tableau",
+        "Statistics",
+        "Data cleaning and reporting"
+      ],
+      "reasoning": "The candidate has 2 of the 6 required skills (Python and SQL), earning 20 out of 60 points. They receive 0 points for experience because their 15 years exceed the required 0 to 3 years range, 0 points for education as they lack a relevant Bachelor's degree, and 10 points for Python falling under good-to-have data science overlap or general backend capabilities, though missing explicit communication skills."
+    }
+  ]
+}

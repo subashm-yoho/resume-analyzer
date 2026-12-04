@@ -1,0 +1,20 @@
+Job Title: Python Developer
+
+About the role:
+We are looking for a Python Developer to build and maintain backend services and REST APIs.
+
+Required skills:
+- Python
+- Django or Flask
+- REST APIs
+- SQL (PostgreSQL or MySQL)
+- Git
+- Unit testing (pytest)
+
+Good to have:
+- Docker
+- CI/CD (GitHub Actions)
+- AWS
+
+Experience: 2 to 5 years
+Education: Bachelor's degree in Computer Science, IT or related field

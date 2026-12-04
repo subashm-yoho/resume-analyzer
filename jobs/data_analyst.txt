@@ -1,0 +1,19 @@
+Job Title: Data Analyst
+
+About the role:
+We are looking for a Data Analyst to turn business data into insights and dashboards.
+
+Required skills:
+- SQL
+- Excel
+- Power BI or Tableau
+- Python (Pandas)
+- Statistics
+- Data cleaning and reporting
+
+Good to have:
+- Communication and presentation skills
+- Basic machine learning
+
+Experience: 0 to 3 years
+Education: Bachelor's degree in Statistics, Mathematics, Computer Science or related field
