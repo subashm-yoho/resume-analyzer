@@ -1,0 +1,16 @@
+Divya Lakshmi
+divya.l@example.com
+Data Analyst
+
+SUMMARY
+Data Analyst with 1 years of experience.
+
+SKILLS
+Excel, SQL, Tableau
+
+EXPERIENCE
+- Maintained MIS reports for finance team (2024-2025).
+- Automated monthly reports with Excel macros.
+
+EDUCATION
+B.Com, 2024

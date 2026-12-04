@@ -1,0 +1,16 @@
+Rahul   M
+
+
+  rahul.m@example.com   
+
+Page 1
+
+SKILLS:   python,,  sql ,   flask
+
+
+EXPERIENCE
+worked   on   backend   for   15  years  (also 60 years exp typo)
+
+
+Page 2
+EDUCATION: diploma 2005
