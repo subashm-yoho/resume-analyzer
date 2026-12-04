@@ -1,0 +1,25 @@
+{
+  "candidate_name": "Priya Sharma",
+  "skills": [
+    "SQL",
+    "Excel",
+    "Power BI",
+    "Python",
+    "Pandas",
+    "Statistics"
+  ],
+  "years_of_experience": 2,
+  "education": [
+    "B.Sc Statistics, Madras University, 2023",
+    "Data Analytics course, Greens Technologies"
+  ],
+  "strengths": [
+    "Two years of data analyst experience",
+    "Proficient in SQL, Python, and Power BI",
+    "Experience presenting insights to management"
+  ],
+  "gaps": [
+    "Limited work history provided",
+    "No advanced machine learning skills listed"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "candidate_name": "Rahul M",
+  "skills": [
+    "python",
+    "sql",
+    "flask"
+  ],
+  "years_of_experience": 15.0,
+  "education": [
+    "diploma 2005"
+  ],
+  "strengths": [
+    "Experienced in backend development",
+    "Knowledge of Python and SQL"
+  ],
+  "gaps": [
+    "Contains conflicting experience claims",
+    "Lacks specific company names and job titles"
+  ]
+}

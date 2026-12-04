@@ -1,0 +1,25 @@
+{
+  "candidate_name": "Meena Iyer",
+  "skills": [
+    "Java",
+    "Spring Boot",
+    "Microservices",
+    "AWS",
+    "Kubernetes",
+    "MySQL",
+    "Python"
+  ],
+  "years_of_experience": 10,
+  "education": [
+    "M.Tech Software Engineering, 2014",
+    "B.E. IT, 2012"
+  ],
+  "strengths": [
+    "Led a team of 8 engineers",
+    "Migrated monolith to AWS reducing costs",
+    "Mentored 12 junior developers"
+  ],
+  "gaps": [
+    "Missing details regarding work experience prior to 2016"
+  ]
+}

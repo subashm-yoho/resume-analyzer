@@ -1,0 +1,23 @@
+{
+  "candidate_name": "Karthik Raj",
+  "skills": [
+    "Python",
+    "Scikit-learn",
+    "TensorFlow",
+    "NumPy",
+    "Matplotlib"
+  ],
+  "years_of_experience": 0,
+  "education": [
+    "B.E. Electronics and Communication, 2026, CGPA 8.2"
+  ],
+  "strengths": [
+    "Co-authored a conference paper",
+    "Completed internship in manufacturing quality control",
+    "Built ANN based disease detection project"
+  ],
+  "gaps": [
+    "Zero years of professional experience",
+    "Limited work history as a fresher"
+  ]
+}

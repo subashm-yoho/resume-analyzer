@@ -1,0 +1,27 @@
+{
+  "candidate_name": "Arun Kumar",
+  "skills": [
+    "Python",
+    "Django",
+    "REST APIs",
+    "PostgreSQL",
+    "Git",
+    "Docker",
+    "pytest",
+    "GitHub Actions"
+  ],
+  "years_of_experience": 3,
+  "education": [
+    "B.E. Computer Science, Anna University, 2022"
+  ],
+  "strengths": [
+    "3 years of Python development experience",
+    "Built APIs serving 20k daily users",
+    "Improved API performance by 35 percent",
+    "Experience with CI/CD and testing"
+  ],
+  "gaps": [
+    "No leadership experience mentioned",
+    "Limited front-end technology skills listed"
+  ]
+}
